@@ -2,7 +2,9 @@
 
 [Aleksander Sekowski](https://github.com/aleksUIX) created and maintains the VASTlint Ruby binding.
 
-High-performance, in-process VAST XML validation for Ruby backends.
+Ruby 0.8.0 bundles VASTlint 0.17.0 for in-process validation.
+
+[VAST 4.4.1](https://vastlint.org/docs/vast-4-4/) uses `<VAST version="4.4">`. In a Linear or NonLinear SIMID `InteractiveCreativeFile`, supply a URI or a single non-empty `HTMLResource`. VASTlint 0.17.0 reports `VAST-4.4-simid-payload` if the payload is empty or mixes both forms.
 
 **Ruby & Rails guide:** [vastlint.org/docs/best-vast-validator-ruby](https://vastlint.org/docs/best-vast-validator-ruby/) · **Rule reference:** [vastlint.org/docs/rules](https://vastlint.org/docs/rules/) · **Web validator:** [vastlint.org/validate](https://vastlint.org/validate) · **Test a live tag URL:** [vastlint.org/tester](https://vastlint.org/tester/) · **Inspect wrapper chains:** [vastlint.org/inspect](https://vastlint.org/inspect/)
 

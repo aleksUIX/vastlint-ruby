@@ -8,8 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Aleksander Sekowski"]
   spec.email = ["alex@vastlint.org"]
 
-  spec.summary = "In-process Ruby bindings for vastlint VAST XML validation"
-  spec.description = "Ruby bindings for the vastlint Rust core via the stable C FFI. Validate VAST XML in a DSP backend and return structured results directly to a React frontend."
+  spec.summary = "Validate VAST XML in Ruby with VAST 4.4.1 inline SIMID HTML checks"
+  spec.description = "Ruby bindings for the vastlint Rust core via the stable C FFI. Validate VAST, VMAP and DAAST XML in process, including VAST 4.4.1 inline SIMID HTML."
   spec.homepage = "https://vastlint.org"
   spec.license = "Apache-2.0"
   spec.required_ruby_version = ">= 3.1"

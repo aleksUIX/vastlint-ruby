@@ -26,6 +26,18 @@ class VastlintTest < Minitest::Test
     assert_kind_of Hash, result.as_json
   end
 
+  def test_inline_simid_payloads
+    inline = read_fixture("inline_simid.xml")
+    result = Vastlint.validate(inline)
+    assert result.valid?
+    assert_equal "4.4", result.version
+
+    mixed = inline.sub("<HTMLResource>", "https://ads.example/offer.html<HTMLResource>")
+    result = Vastlint.validate(mixed)
+    refute result.valid?
+    assert_includes result.issues.map(&:id), "VAST-4.4-simid-payload"
+  end
+
   private
 
   def read_fixture(name)
